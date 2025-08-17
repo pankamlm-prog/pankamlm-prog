@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospify - Hôtellerie et restauration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter', sans-serif; line-height:1.6; color:#333; scroll-behavior:smooth; overflow-x:hidden; background:#dcdcdc; }
+    a { text-decoration:none; color:inherit; }
+    button { cursor:pointer; border:none; }
+
+    header { position:fixed; top:0; left:0; width:100%; background:#cfcfcf; box-shadow:0 2px 5px rgba(0,0,0,0.1); z-index:1000; }
+    nav { display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:0 auto; padding:1rem 2rem; }
+    nav .logo { font-weight:700; font-size:1.5rem; color:#2c3e50; }
+    nav ul { display:flex; list-style:none; gap:1.5rem; }
+    nav ul li a { font-weight:500; padding:0.3rem 0.5rem; border-radius:5px; transition:0.3s; }
+    nav ul li a:hover, nav ul li a.active { background:#b0b0b0; color:#1abc9c; }
+
+    section { min-height:100vh; padding:100px 2rem 50px 2rem; display:flex; flex-direction:column; justify-content:center; background:#dcdcdc; }
+    .container { max-width:1100px; margin:0 auto; }
+
+    h1,h2,h3 { margin-bottom:1rem; color:#2c3e50; }
+    p { margin-bottom:1.2rem; color:#555; font-size:1.1rem; }
+    ul { margin-left:1.5rem; margin-bottom:1.2rem; }
+
+    .btn { display:inline-block; background:#1abc9c; color:#fff; padding:0.8rem 1.5rem; border-radius:8px; font-weight:600; transition:0.3s; margin-top:1rem; }
+    .btn:hover { background:#16a085; }
+
+    .service-card, .project-card, .blog-card { background:#cfcfcf; padding:1.5rem; border-radius:10px; margin-bottom:1.5rem; transition:0.3s; }
+    .service-card:hover, .project-card:hover, .blog-card:hover { transform:translateY(-5px); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; }
+
+    footer { text-align:center; padding:2rem; background:#cfcfcf; margin-top:2rem; color:#555; }
+
+    html { scroll-behavior: smooth; }
+    @media(max-width:768px){ nav ul { flex-direction:column; gap:1rem; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Hospify</div>
+      <ul>
+        <li><a href="#home" class="active">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <div class="container">
+      <h1>Vous cherchez un site moderne, attractif et professionnel pour votre entreprise, restaurant ou hôtel ?</h1>
+      <p>Chez Hospitify, nous transformons votre présence en ligne en une véritable expérience pour vos visiteurs. Nos créations sont pensées pour séduire, informer et convertir vos clients.</p>
+      <a href="#contact" class="btn">Contactez-nous dès maintenant</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>À propos de Hospify</h2>
+      <p>Hospify est une agence spécialisée dans la création de sites web pour l’hôtellerie et la restauration. Nous offrons des solutions sur mesure, rapides, performantes et esthétiques.</p>
+      <p>Chaque site est conçu pour attirer et fidéliser vos clients, optimiser vos réservations et mettre en valeur vos services de manière professionnelle.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="cards">
+        <div class="service-card"><h3>Création de sites web sur mesure</h3><p>Design moderne et adapté à votre identité.</p></div>
+        <div class="service-card"><h3>Sites rapides et optimisés mobile</h3><p>Réservations faciles depuis tous les appareils.</p></div>
+        <div class="service-card"><h3>Intégration de réservation en ligne</h3><p>Simplifiez vos réservations et réduisez les commissions.</p></div>
+        <div class="service-card"><h3>SEO & visibilité Google</h3><p>Soyez trouvé par vos clients avant vos concurrents.</p></div>
+        <div class="service-card"><h3>Maintenance & accompagnement</h3><p>Support continu après la mise en ligne.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contactez-nous</h2>
+      <p>Email : <a href="mailto:webify71@gmail.com">webify71@gmail.com</a></p>
+      <p>WhatsApp / Téléphone : <a href="tel:+0489750320">0489750320</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Hospify. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <h2>Projets</h2>
+    <div class="cards">
+      <div class="project-card">
+        <h3>Transformation digitale sur mesure</h3>
+        <p>Chaque hôtel ou restaurant a une identité unique. Ce projet montre comment nous avons transformé une image de marque traditionnelle en une expérience digitale moderne et personnalisée, permettant d’attirer de nouveaux clients tout en restant fidèle à l’ADN de l’établissement.</p>
+      </div>
+      <div class="project-card">
+        <h3>Plus de réservations, moins d’intermédiaires</h3>
+        <p>Ce projet met en avant l’intégration d’un système de réservation directe. Résultat : moins de dépendance aux plateformes comme Booking, et plus de revenus générés en direct par l’établissement.</p>
+      </div>
+      <div class="project-card">
+        <h3>Une vitrine qui reflète votre excellence</h3>
+        <p>Un site internet est la vitrine de votre savoir-faire. Ici, nous avons conçu une interface élégante et intuitive, alignée sur le standing d’un hôtel haut de gamme, tout en facilitant la navigation des visiteurs.</p>
+      </div>
+      <div class="project-card">
+        <h3>Optimisé pour l’expérience client</h3>
+        <p>L’expérience utilisateur est au cœur de ce projet. De la recherche d’informations à la réservation, chaque étape a été pensée pour être fluide, rapide et agréable, afin de convertir les visiteurs en clients.</p>
+      </div>
+      <div class="project-card">
+        <h3>Technologie, performance et visibilité</h3>
+        <p>Un site performant est un site qui rapporte. Ici, l’accent a été mis sur la vitesse, l’optimisation mobile et le référencement naturel, permettant à l’établissement de gagner en visibilité et en efficacité.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog -->
+<section id="blog">
+  <div class="container">
+    <h2>Blog</h2>
+    <div class="cards">
+      <div class="blog-card">
+        <h3>Pourquoi un hôtel doit avoir son propre site en 2025</h3>
+        <p>Un hôtel qui n’a pas son site perd en crédibilité et en autonomie. Avoir un site permet de mieux contrôler son image, d’augmenter ses réservations directes et de réduire les commissions versées aux intermédiaires.</p>
+      </div>
+      <div class="blog-card">
+        <h3>5 erreurs à éviter sur le site d’un restaurant</h3>
+        <ul>
+          <li>Ne pas afficher le menu</li>
+          <li>Ne pas être adapté aux mobiles</li>
+          <li>Oublier les avis clients</li>
+          <li>Site trop lent</li>
+          <li>Pas de réservation en ligne</li>
+        </ul>
+      </div>
+      <div class="blog-card">
+        <h3>Comment réduire les commissions Booking et Expedia</h3>
+        <p>La clé est simple : inciter vos clients à réserver directement via votre propre site. Offrez un avantage exclusif (réduction, petit-déjeuner offert, boisson de bienvenue) pour récompenser la réservation directe.</p>
+      </div>
+    </div>
+  </div>
+</section>
